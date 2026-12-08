@@ -5,7 +5,7 @@ also listed or marketed as **KurdViewr LiveSport**.
 
 ## Policy page
 
-The policy is published from [index.html](./privacy_policy.html).
+The policy is published from [privacy_policy.html](./privacy_policy.html).
 
 - **App:** LiveSport
 - **Marketing name:** KurdViewr LiveSport
